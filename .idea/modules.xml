@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Practicum--main.iml" filepath="$PROJECT_DIR$/.idea/Practicum--main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Practicum--main/Asliddin_Bokijonov_Pract01_Review/Practicum_Demo_Master/Practicum_Demo_Master.iml" filepath="$PROJECT_DIR$/Practicum--main/Asliddin_Bokijonov_Pract01_Review/Practicum_Demo_Master/Practicum_Demo_Master.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Practicum--main/Asliddin_Bokijonov_Pract01_Review/Product_Demo/Product_Demo.iml" filepath="$PROJECT_DIR$/Practicum--main/Asliddin_Bokijonov_Pract01_Review/Product_Demo/Product_Demo.iml" />
+    </modules>
+  </component>
+</project>
